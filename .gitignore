@@ -1,0 +1,10 @@
+.vs/
+**/bin/
+**/obj/
+session-state/
+.testagent/
+TestResults/
+*.user
+*.suo
+.env
+.env.*
